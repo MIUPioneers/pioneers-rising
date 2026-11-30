@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pioneers Rising: Invest in MIU Athletics</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700;800&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f5f7f2;--surface:#fff;--ink:#16241d;--muted:#52635a;--green:#14402e;--green2:#1f5a42;--gold:#e3a72b;--goldsoft:#fbeec9;--line:#d5ddd3;--on-green:#f3f6f0;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1713;--surface:#18241e;--ink:#eaf0e8;--muted:#a3b3a9;--green:#0b2a1e;--green2:#2c7456;--goldsoft:#3a2f12;--line:#2c3b33;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1713;--surface:#18241e;--ink:#eaf0e8;--muted:#a3b3a9;--green:#0b2a1e;--green2:#2c7456;--goldsoft:#3a2f12;--line:#2c3b33;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Work Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;line-height:1.12;margin:0 0 .5em}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;color:var(--green2)}
+h3{font-size:1.35rem;font-weight:700}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--green2)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+section{padding:68px 0}
+header.top{position:sticky;top:0;z-index:20;background:var(--green);color:var(--on-green);padding:calc(env(safe-area-inset-top,0px) + 10px) 0 10px}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header.top b{font-family:Alegreya,serif;font-size:1.15rem}
+.btn{display:inline-block;background:var(--gold);color:#1b1500;font-weight:600;text-decoration:none;padding:12px 24px;border-radius:999px}
+.btn:hover{filter:brightness(1.07)}
+.hero{background:var(--green);color:var(--on-green);padding:72px 0 80px}
+.hero h1{font-size:clamp(2.2rem,5.4vw,3.9rem);font-weight:800;max-width:19ch}
+.hero .lead{font-size:1.25rem;max-width:56ch}
+.hero .lead strong{color:var(--gold)}
+.hero small{display:block;margin-top:28px;opacity:.8}
+.ph{border:2px dashed var(--line);background:var(--surface);color:var(--muted);border-radius:10px;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;font-size:.92rem;min-height:180px}
+.hero .ph{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.35);color:var(--on-green);min-height:260px;margin-top:40px}
+.tag{background:var(--goldsoft);border-radius:4px;padding:0 5px;font-weight:600}
+.letter{display:grid;grid-template-columns:1fr 280px;gap:44px;align-items:start}
+.letter .ph{min-height:300px;position:sticky;top:80px}
+.sig{font-family:Alegreya,serif;font-size:1.1rem}
+.allam{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0}
+.allam .ph{min-height:150px}
+.allam b{display:block;font-size:1.2rem;font-family:Alegreya,serif;color:var(--ink)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface);margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--goldsoft);font-weight:600}
+tr:last-child td{border-bottom:0}
+.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:22px 0}
+.story{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px}
+.story .ph{min-height:120px;margin-bottom:14px}
+.story p{font-size:.95rem}
+.pull{font-family:Alegreya,serif;font-size:1.35rem;font-weight:700;line-height:1.3;color:var(--green2);border-left:5px solid var(--gold);padding-left:14px;margin:0 0 14px}
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin:26px 0}
+blockquote{margin:0;padding:4px 0 4px 18px;border-left:3px solid var(--gold)}
+blockquote cite{display:block;color:var(--muted);font-size:.9rem;margin-top:6px;font-style:normal}
+.alt{background:var(--surface);border-block:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}
+.stats ul,.plain{padding-left:1.1em;margin:0}
+.stats li,.plain li{margin-bottom:.6em}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.match{background:var(--gold);color:#1b1500;padding:64px 0;text-align:center}
+.match h2{color:#1b1500;font-size:clamp(2rem,5vw,3.4rem);max-width:20ch;margin-inline:auto}
+.match p{margin-inline:auto;font-size:1.15rem}
+.bar{max-width:560px;margin:26px auto 0;text-align:left}
+.bar div{height:16px;background:rgba(27,21,0,.18);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:6%;background:#1b1500}
+.rules{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.rule{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.rule b{font-family:Alegreya,serif;font-size:1.25rem;color:var(--green2);display:block}
+.give{background:var(--green);color:var(--on-green)}
+.give h2{color:var(--gold)}
+.give a{color:var(--gold)}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:24px 0}
+.ways div{border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:20px}
+.fine{font-size:.88rem;opacity:.85}
+footer{padding:28px 0;color:var(--muted);font-size:.9rem;text-align:center}
+@media (max-width:820px){.letter,.cols,.stats,.rules{grid-template-columns:1fr}.allam{grid-template-columns:repeat(2,1fr)}.stories,.quotes,.ways{grid-template-columns:1fr}.letter .ph{position:static;min-height:180px}section{padding:50px 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><b>MIU Pioneers</b><a class="btn" href="#give">Give by December 31</a></div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+<h1>Two years ago, MIU had no athletics. Today we have 74 student-athletes, four All-Americans, and a program that pays for itself.</h1>
+<p class="lead">Now we are ready to become a full NAIA member and grow to 300 student-athletes, each one educated in body, mind and consciousness.</p>
+<p class="lead">Every gift made <strong>by December 31</strong> is doubled by our year-end challenge <span class="tag">[MATCH: confirm donor and amount]</span> and goes straight to what full membership requires.</p>
+<p><a class="btn" href="#give">Make your gift</a></p>
+<div class="ph">Cover photo: one wide action shot of a Pioneers match, or the whole department together. Bright, green and gold, faces visible.</div>
+<small>Maharishi International University Pioneers · Fairfield, Iowa</small>
+</div></div>
+
+<section><div class="wrap letter">
+<div>
+<h2>A letter from Rubén</h2>
+<p>Dear friend of MIU,</p>
+<p>When we started MIU Athletics, we had one team, borrowed fields and a simple idea: that young athletes perform best and live best when they develop from the inside out. We called it Consciousness-Based Sports, and we built every team on it, with group Transcendental Meditation as part of the daily routine.</p>
+<p>Two years later, 74 student-athletes from many countries play nine sports for MIU. Four of our soccer players were just named USCAA All-Americans. Athletics now covers its own costs, and in spring 2027 we expect to be approved as a full member of the NAIA.</p>
+<p>Some of you supported MIU in the past and stepped back. I understand why. We rebuilt this department on transparency: one fundraising process, restricted gifts used only for their purpose, and a report to every donor each semester. Giving to Athletics grew 57% this year because people saw that.</p>
+<p>This is the moment to join us. Your gift before December 31 will help give our athletes the care, the field and the home that full membership requires, and it will be matched.</p>
+<p>With gratitude,</p>
+<p><span class="tag">[SIGNATURE]</span><br><span class="sig"><b>Rubén Sánchez Yepes</b><br>Athletic Director and Director of Consciousness-Based Sports, Maharishi International University</span></p>
+</div>
+<div class="ph">Photo: Rubén with athletes</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Meet our All-Americans</h2>
+<p>In only its third season, Pioneers men’s soccer placed four players on the USCAA Division 1 All-America teams.</p>
+<div class="allam">
+<div class="ph">Graphic: Jayden Hulley</div><div class="ph">Graphic: Estevão Gonçalves</div><div class="ph">Graphic: Lewis Brabin</div><div class="ph">Graphic: Juan Jose Najas</div>
+</div>
+<div class="tbl"><table>
+<tr><th>Player</th><th>Honor</th></tr>
+<tr><td>Jayden Hulley, #4</td><td>USCAA All-American, 1st Team</td></tr>
+<tr><td>Estevão Gonçalves, #11</td><td>USCAA All-American, 1st Team</td></tr>
+<tr><td>Lewis Brabin, #3</td><td>USCAA All-American, 2nd Team</td></tr>
+<tr><td>Juan Jose Najas, #33, goalkeeper and captain</td><td>USCAA All-American, Honorable Mention</td></tr>
+</table></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Our athletes, in their own words</h2>
+<div class="stories">
+<div class="story">
+<div class="ph">Portrait: Jayden Hulley</div>
+<p class="pull">“We achieve more together!”</p>
+<p><b>Jayden Hulley, men’s soccer, South Africa</b></p>
+<p>A moment I’ll never forget! Being named USCAA First Team All-American is an incredible honour, and even more special to share with my brothers and teammates who have worked, sacrificed and battled alongside me all season.</p>
+<p>A heartfelt thank you to Coach Caio for believing in us, pushing us and helping us grow both on and off the field. This recognition is a reflection of the team, the brotherhood and everything we’ve put into this season.</p>
+</div>
+<div class="story">
+<div class="ph">Portrait: first-year international athlete</div>
+<p class="pull"><span class="tag">[Pull quote: the athlete’s best sentence]</span></p>
+<p><b><span class="tag">[NAME], [sport], [home town and country]</span></b></p>
+<p><span class="tag">[Story, 120–150 words: where I came from and why I chose MIU; what daily meditation changed for me in sport and in class; one moment I am proud of; what I want to do after MIU.]</span></p>
+</div>
+<div class="story">
+<div class="ph">Portrait: Giu Riccioti</div>
+<p class="pull">“My preparation has been more mental than physical.”</p>
+<p><b>Giu Riccioti, women’s cross country</b>, on competing at the USCAA National Championship for MIU</p>
+<p>I’m very happy about this opportunity. Last year I trained a lot but narrowly missed qualifying. This year, I feel more confident and also more at peace. I believe that has a lot to do with MIU’s philosophy. I’m excited to put into practice everything I’ve been working on these past few months.</p>
+</div>
+</div>
+<h3>What students say about Playing Well, MIU’s performance and well-being course (August 2026)</h3>
+<div class="quotes">
+<blockquote>“I became more motivated to become physically stronger, as well as nurture the different components that create success instead of seeing success as one giant entity to tackle.”<cite>MIU student, Playing Well course</cite></blockquote>
+<blockquote>“Discovering TM, how to face problems, and develop a positive mindset.”<cite>MIU student, on their most significant experience</cite></blockquote>
+<blockquote><span class="tag">[Head coach quote]</span><cite><span class="tag">[Caio Pereira or Lynika Collins]</span></cite></blockquote>
+<blockquote><span class="tag">[Parent quote]</span><cite><span class="tag">[Name], parent of [athlete], [country]</span></cite></blockquote>
+<blockquote><span class="tag">[Community quote]</span><cite><span class="tag">[FASA coach or Fairfield business partner]</span></cite></blockquote>
+</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>What we have built in two years</h2>
+<div class="tbl"><table>
+<tr><th></th><th>Last year (2025–26)</th><th>This year (2026–27)</th></tr>
+<tr><td>Student-athletes (FTE)</td><td>19</td><td>74</td></tr>
+<tr><td>Sports</td><td>4</td><td>9</td></tr>
+<tr><td>Athletics’ result for MIU, before donations</td><td>–$332,687</td><td>Breakeven (+$6,537)</td></tr>
+<tr><td>Giving to Athletics</td><td>$329,440</td><td>$517,750 (+57%)</td></tr>
+</table></div>
+<ul class="plain">
+<li><b>Four All-Americans</b> in men’s soccer, and one USCAA Player of the Week.</li>
+<li><b>First appearance</b> at the USCAA National Championship, in women’s cross country.</li>
+<li><b>Field House Phase 2 complete:</b> ready for intercollegiate basketball.</li>
+<li><b>More than $70,000 from the USTA</b> to resurface 10 tennis courts.</li>
+<li><b>16 of 20 NAIA membership requirements complete;</b> NAIA site visit hosted October 28, 2026.</li>
+<li><b>Every coach and team in Consciousness-Based Sports training,</b> with team meditation before every game.</li>
+</ul>
+</div></section>
+
+<section><div class="wrap">
+<h2>Why MIU is different</h2>
+<div class="ph" style="min-height:300px;margin-bottom:24px">Photo (half page): athletes in group meditation before a game. The image no other college can show.</div>
+<p>Every NAIA school offers scholarships and facilities. <b>Only MIU builds athletes from the inside out.</b> Consciousness-Based Sports combines daily group Transcendental Meditation with training in how to create peak performance before, during and after competition. Every coach writes a personal coaching philosophy and a team “Perfect Game” model; every athlete builds a personal Perfect Game playbook. An independent assessment is measuring the effect on performance and well-being.</p>
+<p><span class="tag">[EARLY RESULT: one number from the October baseline or fall results, such as team GPA or retention]</span></p>
+<div class="cols">
+<div><h3>Athletics is MIU’s next ComPro</h3><p>The Computer Professionals master’s program brought a new population of serious students to Fairfield: <a href="https://www.eventbrite.com/o/computer-science-dept-maharishi-intl-univ-31546247713">3,800 graduates from 102 nations since 1996</a>, with Consciousness-Based education at its heart. Athletics brings the same energy to undergraduate life.</p></div>
+<div><h3>Iowa colleges have grown through athletics</h3><p>William Penn University reached <a href="https://www.wmpenn.edu/news-story/record-enrollment-2023/">a record 1,118 traditional campus students in fall 2023</a>, and athletes are <a href="https://campusguide.com/colleges/william-penn-university/athletics">57% of its students</a>. Mount Mercy grew from <a href="https://littlevillagemag.com/mount-mercy-university-to-bring-football-program-possibly-marching-band-to-campus/">about 385 athletes in 2015 to more than 600</a>. MIU has the same opportunity, plus something none of them has.</p></div>
+</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>The moment: full NAIA membership</h2>
+<p>MIU applied for full membership in the NAIA in November 2026 and aims to compete as a full member from <b>July 1, 2027</b>. Full membership opens national championships, conference play, stronger recruiting and national visibility for every Pioneers team. <a href="https://www.naia.org/why-naia/advantage">79% of NAIA members qualify for a national championship.</a></p>
+<p>The two remaining requirements that need funding are <b>professional sports medicine care</b> for every athlete, and <b>a home soccer field</b> that meets NAIA standards. Both are at the top of the list below.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>Where your gift goes</h2>
+<div class="ph" style="margin-bottom:24px">Photo: the athletic training room today (before), next to an athlete receiving care</div>
+<h3>Year-end priorities: what full membership needs first</h3>
+<div class="tbl"><table>
+<tr><th>Priority</th><th>Total</th><th>What a gift buys</th><th>Recognition</th></tr>
+<tr><td><b>Athletic training room</b></td><td>$50,000</td><td>$5,000 an AED and emergency kit · $5,000 a cold-compression unit · $2,500 recovery boots · $1,250 a treatment table</td><td>Room naming at $50,000</td></tr>
+<tr><td><b>On-campus soccer field</b></td><td>$1,000,000</td><td>Playing field. Naming rights from $500,000; the gift that gives MIU its first permanent home field</td><td>Field name</td></tr>
+<tr><td><b>Dexter Park, temporary home field</b></td><td>$99,000</td><td>$8,600 NAIA goals · $8,900 a scoreboard · $16,800 for 140 seats. All move to campus later, and 400 local youth players use them too</td><td>Home-field signage</td></tr>
+</table></div>
+<h3>Building the Pioneer experience</h3>
+<div class="tbl"><table>
+<tr><th>Gift</th><th>Amount</th><th>Recognition</th></tr>
+<tr><td>Consciousness-Based Sports program: training, retreats and research for every team</td><td>$100,000 a year</td><td>Program sponsor</td></tr>
+<tr><td>Development of Consciousness for Athletics: daily group meditation for every athlete</td><td>$42,000 a year</td><td>Named position</td></tr>
+<tr><td>Campus safety lighting</td><td>$150,000</td><td>Campus recognition</td></tr>
+<tr><td>High-rise renovation: rooms for about 100 athletes</td><td>$250,000 per building</td><td>Residence naming</td></tr>
+<tr><td>Stadium lights, bleachers, fencing and scoreboard</td><td>$10,000–$250,000</td><td>Sponsor recognition</td></tr>
+</table></div>
+<p><b>Every gift counts.</b> Gifts of any size go to the Pioneers Athletics Fund. Giving circles: <b>Pioneer Friend</b> $100+ · <b>Pioneer Club</b> $1,000+ · <b>Captain’s Circle</b> $5,000+ · <b>Champions Circle</b> $25,000+. All circle members are listed in the Pioneers program and invited to a home game with the team.</p>
+</div></section>
+
+<div class="match"><div class="wrap">
+<h2>Double your impact. Every gift matched, dollar for dollar, through December 31.</h2>
+<p><span class="tag">[LEAD DONOR NAME, or “A friend of MIU Athletics”]</span> will match every gift made by December 31, 2026, up to <span class="tag">$[AMOUNT]</span>. A $1,000 gift becomes $2,000 for our athletes.</p>
+<div class="bar"><div role="img" aria-label="Progress toward goal"><i></i></div><p style="margin-top:8px;font-size:1rem"><span class="tag">$[raised] of $[goal] raised</span></p></div>
+<p><a class="btn" style="background:#16241d;color:#fff" href="#give">Give now</a></p>
+</div></div>
+
+<section><div class="wrap">
+<h2>Your gift is protected</h2>
+<p>We know trust is earned. Every gift to MIU Athletics follows four rules:</p>
+<div class="rules">
+<div class="rule"><b>Restricted</b>Your gift goes into the restricted Pioneers Athletics Fund and is used only for the purpose you choose.</div>
+<div class="rule"><b>Overseen</b>A Donor Advisory Council, chaired by Michael Bush, head of MIU’s Development Office, reviews how gifts are used. <span class="tag">[MEMBERS: 4–6 names]</span></div>
+<div class="rule"><b>Reported</b>Every donor receives a one-page report each semester: athletes enrolled, grades, NAIA progress, and exactly how gifts were spent.</div>
+<div class="rule"><b>Backed by MIU</b>MIU invests its own funds alongside yours.</div>
+</div>
+<blockquote style="margin-top:28px"><span class="tag">[Two or three sentences committing MIU to fund its share of the growth plan and to keep every gift restricted to its purpose.]</span><cite>Bill Smith, CEO, Maharishi International University</cite></blockquote>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>What your gift returns</h2>
+<p><b>Your gift builds; it does not fill a gap.</b> Athletics already covers its own costs, so every dollar you give goes to growth.</p>
+<ul class="plain">
+<li><b>For the athletes:</b> care when they are injured, a field to call home, and an education that develops the whole person.</li>
+<li><b>For MIU:</b> each student-athlete brings about $12,500–$14,500 a year to MIU after costs. Our plan grows Athletics to 300 students by fall 2029, returning about $2.4M a year to the University, even after new staff and programs.</li>
+<li><b>For Fairfield:</b> home games, youth clinics, and better fields for 400 local young players.</li>
+</ul>
+</div></section>
+
+<section class="give" id="give"><div class="wrap">
+<h2>How to give by December 31</h2>
+<div class="ways">
+<div><b>Online</b><p><span class="tag" style="color:#1b1500">[GIVING LINK from the Development Office]</span><br>Note “Pioneers Athletics” and the priority you choose.</p></div>
+<div><b>By check</b><p>Payable to Maharishi International University, memo “Pioneers Athletics Fund”, mailed to <span class="tag" style="color:#1b1500">[ADDRESS]</span>.</p></div>
+<div><b>Stock, multi-year pledges, naming gifts</b><p>Talk with us directly.</p></div>
+</div>
+<p><b>Rubén Sánchez Yepes</b>, Athletic Director · <a href="mailto:athletic.director@miu.edu">athletic.director@miu.edu</a> · <span class="tag" style="color:#1b1500">[PHONE]</span><br>
+<b>Michael Bush</b>, Development Office · <span class="tag" style="color:#1b1500">[EMAIL]</span> · <span class="tag" style="color:#1b1500">[PHONE]</span></p>
+<p class="fine"><span class="tag" style="color:#1b1500">[TAX WORDING approved by MIU Finance.]</span> Gifts must be received or postmarked by December 31, <b>2026</b> to count for the 2026 tax year and the year-end match.</p>
+</div></section>
+
+<div class="wrap" style="padding-top:40px"><div class="ph" style="min-height:260px;flex-direction:column;gap:8px">Closing photo: the team together after a win<br><b style="font-family:Alegreya,serif;font-size:1.4rem;color:var(--ink)">“<span class="tag">[One athlete’s pull quote.]</span>”</b></div></div>
+</main>
+<footer>Maharishi International University Pioneers · Fairfield, Iowa · <span class="tag">[athletics website]</span></footer>
+</body>
+</html>
